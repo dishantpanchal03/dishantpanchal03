@@ -1,6 +1,6 @@
 <div align="center">
   
-# Hii there 👋
+# Hello there 👋
 
 </div>
 
